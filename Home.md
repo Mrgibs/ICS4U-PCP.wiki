@@ -23,6 +23,7 @@ We will learn about C# and get a good grade (hopefully)
 ## Foreseeable Challenges
 * learning two new languages
 * making game work on Mac OSX ANDD Windows 7 - 10
+* Plot (Save freaking peach)
 
 ## High-Level Learning & Action Outline
  * Brainstorm application functionality - 1 Week

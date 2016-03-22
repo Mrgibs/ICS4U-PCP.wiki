@@ -7,8 +7,8 @@ To create a three dimensional first person side scroller with FPS mechanics in t
 We both grew up playing Mario and are both avid fans of FPS games and thought it would be an interesting and challenging concept to combined the two.
 
 ## Languages
-*C# 
-*Swift
+* C# 
+* Swift
 * Facebook / Twitter post integration (Points, Time, etc)
 
 ## Technology
